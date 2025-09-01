@@ -18,7 +18,7 @@ form {
     align-items: center;
 }
 
-form::placeholder {
+input::placeholder {
     color: white;
 }
 
